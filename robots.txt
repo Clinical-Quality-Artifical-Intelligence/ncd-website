@@ -1,3 +1,26 @@
 User-agent: *
 Allow: /
+
+# Explicitly welcome AI search and assistant crawlers
+User-agent: bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
 Sitemap: https://nursingcitizendevelopment.com/sitemap.xml
+# Machine-readable LLM guides:
+# https://nursingcitizendevelopment.com/llms.txt
+# https://nursingcitizendevelopment.com/llms-full.txt

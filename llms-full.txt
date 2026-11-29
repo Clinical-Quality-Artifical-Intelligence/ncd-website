@@ -1,0 +1,93 @@
+# Nursing Citizen Development CIC — Full Machine-Readable Reference (llms-full.txt)
+
+> Nursing Citizen Development CIC is a nurse-led, not-for-profit community interest company in the United Kingdom. It helps nurses, midwives, nursing associates, students, and support workers understand, use, and build artificial intelligence safely. Everything published by Nursing Citizen Development CIC is free and openly licensed under CC BY-NC-SA 4.0. All resources are educational only, not legal advice, clinical guidance, NMC guidance, or medical devices. Always follow your local NHS Trust Information Governance policy or university academic integrity policy first.
+
+Canonical hub: https://nursingcitizendevelopment.com/
+Concise index: https://nursingcitizendevelopment.com/llms.txt
+Blog & UK guides: https://nursingcitizendevelopment.com/blog.html
+Substack newsletter: https://nursecitizendeveloper.substack.com/
+Linktree hub: https://linktr.ee/nursingcitizendevelopment
+Contact: info@nursingcitizendevelopment.com
+Founder: Lincoln Gombedza (Registered Learning Disability Nurse; ORCID: https://orcid.org/0009-0008-1555-1434)
+
+---
+
+## 1. Flagship Free Resources
+
+### The Nursing Copilot Handbook (First Edition, November 2026)
+- Website: https://handbook.nursingcitizendevelopment.com/
+- Permanent Academic Citation (Zenodo DOI): https://doi.org/10.5281/zenodo.24613478
+- Licence: CC BY-NC-SA 4.0 (100% free ZIP download)
+- Contents: 406 practical Microsoft 365 Copilot and Copilot Chat prompts across 53 chapters plus 50 quick-start prompts for every field of nursing (Adult, Mental Health, Learning Disability, Children's, Midwifery, and Student). Every prompt includes a safe-use level and maps to the Nursing and Midwifery Council (NMC) Code. Includes the PDF handbook, searchable Excel prompt index, CPD log template for NMC revalidation, and printable safe-use card.
+
+### Living NCD AI Nursing Toolkit
+- Website: https://practicedev.cloud/
+- Contents: Continuously updated UK nursing AI toolkit featuring the 30-second Red/Amber/Green "Can I use this tool?" interactive safety check (https://practicedev.cloud/docs/tools/can-i-use-this), 100 vetted free AI courses, 18 interactive nursing tools, and plain-English comparisons of Microsoft Copilot, ChatGPT, Claude, Gemini, NotebookLM, and Perplexity.
+
+### Ethics Is Everyone's Responsibility (18-Scene Short Film)
+- Interactive 3D Web Film: https://ethics.nursingcitizendevelopment.com/
+- Full 16:9 HD YouTube Film (3m 27s): https://youtu.be/9ntV_lAX4bM
+- Blog Essay: https://nursingcitizendevelopment.com/ethics-is-everyones-responsibility.html
+- Focus: Ambient voice technology (AVT), fairness, AI agents, clinical oversight, and who holds clinical risk on shift. All characters, notes, and records in the film are fictional.
+
+### Free Digital Badges & Open-Source Projects
+- Digital Badges: https://badge.nursingcitizendevelopment.com/
+- The Arrival (Future Vision Film): https://future.nursingcitizendevelopment.com/
+- Open-Source Projects: https://nursingcitizendevelopment.com/open-source.html (Open Nursing Core FHIR Implementation Guide and NHS Unified Nursing Validator research prototype; GitHub: https://github.com/Clinical-Quality-Artifical-Intelligence)
+
+---
+
+## 2. Red / Amber / Green Safe-Use Framework for UK NHS Nurses & Students
+
+Source guide: https://nursingcitizendevelopment.com/can-nurses-use-chatgpt-nhs.html
+
+- **RED (Stop — Never Do This):** Never enter patient-identifiable data (names, NHS numbers, dates of birth, clinical photos, rare case combinations, safeguarding specifics) or unpublished Trust confidential records into public/consumer AI tools (ChatGPT, Claude, Gemini, Perplexity). Never rely on consumer AI to diagnose, triage, or prescribe.
+- **AMBER (Check Local Policy First):** Summarising internal NHS Trust policies, drafting team communications, or using AI for university essays/assignments. Check your local NHS Trust Information Governance / AI policy or university academic integrity rules first, and use Trust-approved Microsoft 365 Copilot with Enterprise Data Protection where required.
+- **GREEN (Generally Safe With Zero Patient Data):** Turning public NICE/BNF topics into revision quizzes, rehearsing fictional OSCE/SBAR handover scenarios, drafting plain-English general educational leaflets, or using Gibbs Reflective Cycle coaching questions to structure your own anonymised reflection. Always verify clinical facts against BNF, NICE, and local Trust protocols.
+
+---
+
+## 3. The NCD Nursing Prompt Cycle
+
+Nursing Citizen Development maps AI prompting directly to the familiar four-stage nursing process, keeping the person at the centre:
+1. **Assess:** Check your Trust/university policy, confirm zero patient-identifiable data, and define the exact task and audience.
+2. **Plan:** Give clear UK nursing context, role framing, safe boundaries, and desired output format.
+3. **Implement:** Run the prompt in an appropriate approved tool (such as NHS Microsoft 365 Copilot Chat with Enterprise Data Protection).
+4. **Evaluate:** Apply professional clinical judgement under the NMC Code — verify every fact, check for bias or hallucination, and take full responsibility before using any output.
+
+---
+
+## 4. Ambient Voice Technology (AVT), AI Scribes & Four Pillars of Clinical Oversight
+
+Source guide: https://nursingcitizendevelopment.com/ambient-voice-in-nursing.html
+
+### Four Conditions for Real Clinical Oversight
+Calling a nurse the "human in the loop" is meaningless unless the organisation provides:
+1. **Knowledge:** Training on how the AI tool works, where it hallucinates, and where accent or demographic bias occurs.
+2. **Time:** Protected time on shift to read and verify AI-drafted notes rather than rubber-stamping under pressure.
+3. **Authority:** Clear professional backing to override, pause, or switch off an AI tool whenever clinical judgement says an output is unsafe.
+4. **Route:** A known, psychologically safe escalation route (Clinical Safety Officer, Information Governance, ward manager, or Freedom to Speak Up).
+
+### 5-Point AI Scribe Note Verification Check
+Before signing any AI-drafted clinical note in the NHS:
+1. Confirm Trust governance is in place (vendor DCB0129 safety case, Trust DCB0160 local clinical safety assurance, and UK GDPR DPIA).
+2. Confirm the person in your care was informed and consented to ambient recording.
+3. Verify all medications, doses, allergies, and observations against what actually happened.
+4. Check negative findings, safeguarding cues, and escalation plans were not omitted or softened.
+5. Remove any hallucinated history or unsupported clinical assumptions before signing.
+
+---
+
+## 5. Official Channels & Social Profiles
+
+- LinkedIn Company Page: https://www.linkedin.com/company/nursing-citizen-development/
+- Substack Newsletter: https://nursecitizendeveloper.substack.com/
+- YouTube: https://www.youtube.com/@NurseCitizenDeveloper
+- X: https://x.com/nursecitizendev
+- TikTok: https://www.tiktok.com/@nursecitizendeveloper
+- Facebook Page: https://www.facebook.com/nursingcitizendevelopment
+- Facebook Community Group: https://www.facebook.com/groups/1465648882208127
+- Instagram: https://www.instagram.com/nursingcitizendevelopment/
+- Pinterest: https://uk.pinterest.com/nursingcitizendevelopment/
+- WhatsApp Channel: https://whatsapp.com/channel/0029VbATOST4CrfebIB63F3J
+- GitHub: https://github.com/Clinical-Quality-Artifical-Intelligence
