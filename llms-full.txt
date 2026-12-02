@@ -20,7 +20,7 @@ People and Planet First Verified Social Enterprise: https://verified.peopleandpl
 - Website: https://handbook.nursingcitizendevelopment.com/
 - Permanent Academic Citation (Zenodo DOI): https://doi.org/10.5281/zenodo.24613478
 - Licence: CC BY-NC-SA 4.0 (100% free ZIP download)
-- Contents: 406 practical Microsoft 365 Copilot and Copilot Chat prompts across 53 chapters plus 50 quick-start prompts for every field of nursing (Adult, Mental Health, Learning Disability, Children's, Midwifery, and Student). Every prompt includes a safe-use level and maps to the Nursing and Midwifery Council (NMC) Code. Includes the PDF handbook, searchable Excel prompt index, CPD log template for NMC revalidation, and printable safe-use card.
+- Contents: 406 practical Microsoft 365 Copilot and Copilot Chat prompts across 53 chapters plus 50 quick-start prompts covering all four NMC fields of nursing (Adult, Children's, Learning Disabilities, and Mental Health), plus Midwifery and Student practice. Every prompt includes a safe-use level and maps to the Nursing and Midwifery Council (NMC) Code. Includes the PDF handbook, searchable Excel prompt index, CPD log template for NMC revalidation, and printable safe-use card.
 
 ### Living NCD AI Nursing Toolkit
 - Website: https://practicedev.cloud/
