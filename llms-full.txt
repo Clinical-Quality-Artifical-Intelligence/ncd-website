@@ -26,6 +26,11 @@ People and Planet First Verified Social Enterprise: https://verified.peopleandpl
 - Website: https://practicedev.cloud/
 - Contents: Continuously updated UK nursing AI toolkit featuring the 30-second Red/Amber/Green "Can I use this tool?" interactive safety check (https://practicedev.cloud/docs/tools/can-i-use-this), 100 vetted free AI courses, 18 interactive nursing tools, and plain-English comparisons of Microsoft Copilot, ChatGPT, Claude, Gemini, NotebookLM, and Perplexity.
 
+### What I Heard: Ambient Voice Technology in Nursing (12-Scene Short Film)
+- Interactive 3D Web Film: https://avt.nursingcitizendevelopment.com/
+- Companion Guide: https://nursingcitizendevelopment.com/ambient-voice-in-nursing.html
+- Focus: Ambient voice technology (AI scribes) in UK nursing, told by the AI scribe itself across one night shift — consent, omissions, accent equity, clinical oversight, and five questions to ask before signing a note. All people, conversations, and notes in the film are fictional.
+
 ### Ethics Is Everyone's Responsibility (18-Scene Short Film)
 - Interactive 3D Web Film: https://ethics.nursingcitizendevelopment.com/
 - Full 16:9 HD YouTube Film (3m 27s): https://youtu.be/9ntV_lAX4bM
