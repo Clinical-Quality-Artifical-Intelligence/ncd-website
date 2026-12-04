@@ -4,6 +4,7 @@
 
 Canonical hub: https://nursingcitizendevelopment.com/
 Concise index: https://nursingcitizendevelopment.com/llms.txt
+Design system (for AI coding agents): https://nursingcitizendevelopment.com/design.md
 Blog & UK guides: https://nursingcitizendevelopment.com/blog.html
 Substack newsletter: https://nursecitizendeveloper.substack.com/
 Linktree hub: https://linktr.ee/nursingcitizendevelopment
