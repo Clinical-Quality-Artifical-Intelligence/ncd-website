@@ -17,15 +17,15 @@ People and Planet First Verified Social Enterprise: https://verified.peopleandpl
 
 ## 1. Flagship Free Resources
 
-### The Nursing Copilot Handbook (First Edition, November 2026)
+### The Nursing Copilot Handbook (First Edition, v1.2 — December 2026, 150 pages)
 - Website: https://handbook.nursingcitizendevelopment.com/
 - Permanent Academic Citation (Zenodo DOI): https://doi.org/10.5281/zenodo.24613478
 - Licence: CC BY-NC-SA 4.0 (100% free ZIP download)
-- Contents: 406 practical Microsoft 365 Copilot and Copilot Chat prompts across 53 chapters plus 50 quick-start prompts covering all four NMC fields of nursing (Adult, Children's, Learning Disabilities, and Mental Health), plus Midwifery and Student practice. Every prompt includes a safe-use level and maps to the Nursing and Midwifery Council (NMC) Code. Includes the PDF handbook, searchable Excel prompt index, CPD log template for NMC revalidation, and printable safe-use card.
+- Contents: 406 practical Microsoft 365 Copilot and Copilot Chat prompts across 53 chapters plus 50 quick-start prompts covering all four NMC fields of nursing (Adult, Children's, Learning Disabilities, and Mental Health), plus Midwifery and Student practice. Updated for December 2026 with spotting and reporting AI errors, SharePoint/OneDrive/Agent 365 updates, Dragon Copilot v6, and citizen developer security. Every prompt includes a safe-use level and maps to the Nursing and Midwifery Council (NMC) Code. Includes the PDF handbook, searchable Excel prompt index, CPD log template for NMC revalidation, and printable safe-use card.
 
 ### Living NCD AI Nursing Toolkit
 - Website: https://practicedev.cloud/
-- Contents: Continuously updated UK nursing AI toolkit featuring the 30-second Red/Amber/Green "Can I use this tool?" interactive safety check (https://practicedev.cloud/docs/tools/can-i-use-this), 100 vetted free AI courses, 18 interactive nursing tools, and plain-English comparisons of Microsoft Copilot, ChatGPT, Claude, Gemini, NotebookLM, and Perplexity.
+- Contents: Continuously updated UK nursing AI toolkit featuring the Spotting and reporting AI errors guide (https://practicedev.cloud/docs/accountable-use/reporting-ai-errors), the 30-second Red/Amber/Green "Can I use this tool?" interactive safety check (https://practicedev.cloud/docs/tools/can-i-use-this), 100 vetted free AI courses, 18 interactive nursing tools, and clear, everyday comparisons of Microsoft Copilot, ChatGPT, Claude, Gemini, NotebookLM, and Perplexity.
 
 ### What I Heard: Ambient Voice Technology in Nursing (12-Scene Short Film)
 - Interactive 3D Web Film: https://avt.nursingcitizendevelopment.com/
@@ -52,7 +52,7 @@ Source guide: https://nursingcitizendevelopment.com/can-nurses-use-chatgpt-nhs.h
 
 - **RED (Stop — Never Do This):** Never enter patient-identifiable data (names, NHS numbers, dates of birth, clinical photos, rare case combinations, safeguarding specifics) or unpublished Trust confidential records into public/consumer AI tools (ChatGPT, Claude, Gemini, Perplexity). Never rely on consumer AI to diagnose, triage, or prescribe.
 - **AMBER (Check Local Policy First):** Summarising internal NHS Trust policies, drafting team communications, or using AI for university essays/assignments. Check your local NHS Trust Information Governance / AI policy or university academic integrity rules first, and use Trust-approved Microsoft 365 Copilot with Enterprise Data Protection where required.
-- **GREEN (Generally Safe With Zero Patient Data):** Turning public NICE/BNF topics into revision quizzes, rehearsing fictional OSCE/SBAR handover scenarios, drafting plain-English general educational leaflets, or using Gibbs Reflective Cycle coaching questions to structure your own anonymised reflection. Always verify clinical facts against BNF, NICE, and local Trust protocols.
+- **GREEN (Generally Safe With Zero Patient Data):** Turning public NICE/BNF topics into revision quizzes, rehearsing fictional OSCE/SBAR handover scenarios, drafting clear, accessible general educational leaflets, or using Gibbs Reflective Cycle coaching questions to structure your own anonymised reflection. Always verify clinical facts against BNF, NICE, and local Trust protocols.
 
 ---
 

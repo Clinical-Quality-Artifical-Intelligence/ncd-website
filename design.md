@@ -6,7 +6,7 @@
 
 Canonical URL: `https://nursingcitizendevelopment.com/design.md`
 Machine-readable content guide: `https://nursingcitizendevelopment.com/llms.txt`
-Last verified: `2026-12-04`
+Last verified: `2026-12-12`
 
 ---
 
@@ -14,9 +14,9 @@ Last verified: `2026-12-04`
 
 Nursing Citizen Development's aesthetic is **calm, trustworthy, nurse-led editorial** — never generic SaaS hype and never sterile clinical grey.
 
-- **Light-first for reading and learning** (`nursingcitizendevelopment.com`, `practicedev.cloud`): crisp paper surfaces (`#F7FAFC` / `#FFFFFF`), deep NCD Navy (`#011B32`) headings and structure, Stethoscope Blue (`#0068A8`) links, and accessible Teal (`#00796B`) eyebrows.
-- **Dark-first for projected cinema and broadcast** (`avt.nursingcitizendevelopment.com`, `ethics.nursingcitizendevelopment.com`, Microsoft Teams backgrounds, Tali animated films): deep NCD Navy (`#011B32` / `#010B16`) canvas with glowing Circuit Teal (`#01E4CD`) and Sky Blue (`#01ACFD`) accents.
-- **Tactile print-inspired depth:** Interactive cards use crisp hard-edged offset bases (`4px` navy base shadow shifting to teal on hover) rather than muddy diffuse drop shadows or glassmorphism blur.
+- **Light-first NCD Blue Liquid Glass for reading and learning** (`nursingcitizendevelopment.com`, `handbook.nursingcitizendevelopment.com`, `practicedev.cloud`): calm blue-tinted paper surfaces (`#F2F7FC` / `#E8F1FA`), translucent white glass cards (`rgba(255, 255, 255, 0.88)`), deep NCD Navy (`#011B32`) headings and structure, NCD Blue (`#0068A8`) links, eyebrows, tags, and buttons, and Stethoscope Blue (`#01ACFD` / `#66D1FF`) accents on dark Navy sections.
+- **Dark-first for projected cinema and broadcast** (`avt.nursingcitizendevelopment.com`, `ethics.nursingcitizendevelopment.com`, Microsoft Teams backgrounds, Tali animated films): deep NCD Navy (`#011B32` / `#010B16`) canvas with glowing Stethoscope Blue (`#01ACFD`) and Sky Blue (`#66D1FF`) accents.
+- **Liquid Glass depth:** Interactive cards use translucent surfaces, crisp `1px` specular white rims, rounded `22px` corners, pill buttons (`999px`), and soft blue-tinted elevation rather than heavy dark-ink hard borders or teal primary UI tokens.
 
 ---
 
@@ -29,14 +29,12 @@ Nursing Citizen Development's aesthetic is **calm, trustworthy, nurse-led editor
 | `--navy` / `--ink` | `#011B32` | Primary dark ink, header, footer, display headings | Primary structural anchor on light and dark modes |
 | `--navy-2` | `#072A4A` | Secondary dark surface | Dark-section cards and subtle gradients |
 | `--navy-tint` | `#123E66` | Dark border / subtle hover | Hairline dividers on dark backgrounds |
-| `--text-blue` / `--link` | `#0068A8` | Primary interactive blue, links, buttons | High-contrast accessible blue on light surfaces |
-| `--text-teal` | `#00796B` | Accessible teal text, eyebrows, success accents | Use `#00796B` (never `#01E4CD`) for text on light backgrounds |
-| `--teal` | `#01E4CD` | Circuit Teal highlight | Use **only** on dark `#011B32` backgrounds or decorative hairlines |
-| `--teal-soft` | `#7EF7E8` | Soft teal glow | Subtle radial highlights on dark surfaces |
-| `--blue` | `#01ACFD` | Sky Blue highlight | Dark-mode data/diagram accent |
-| `--paper` | `#F7FAFC` | Primary page background | Calm clinical off-white (reduces glare vs stark `#FFFFFF`) |
-| `--white` / `--surface` | `#FFFFFF` | Card surface | Clean elevated content cards |
-| `--mist` | `#EEF4F8` | Alternating section surface | Soft section rhythm (`section.alt`) |
+| `--text-blue` / `--link` | `#0068A8` | Primary interactive blue, links, eyebrows, tags, and light-mode buttons | High-contrast accessible NCD Blue on light surfaces |
+| `--blue` | `#01ACFD` | Stethoscope Blue highlight | Primary bright accent on dark `#011B32` surfaces, hero CTAs, and active indicators |
+| `--blue-soft` | `#66D1FF` | Soft sky-blue highlight | Dark-surface links, eyebrows, and subtle radial highlights |
+| `--paper` | `#F2F7FC` | Primary page background | Calm blue-tinted off-white canvas |
+| `--white` / `--surface` | `#FFFFFF` | Card surface | Translucent glass cards (`rgba(255, 255, 255, 0.88)`) |
+| `--mist` | `#E8F1FA` | Alternating section surface | Soft section rhythm (`section.alt`) |
 | `--surface-sunk` | `#EAF1F6` | Inset panels / tables | Subtle recessed containers |
 | `--ink` / `--text` | `#1F3447` | Primary body copy | High-readability dark slate on `#F7FAFC` / `#FFFFFF` |
 | `--slate` / `--text-muted` | `#3E5568` | Secondary captions, intros | Accessible muted copy |
@@ -75,7 +73,7 @@ Every interactive element must preserve a high-visibility yellow-and-navy focus 
   - `h1`: `clamp(2.2rem, 5.4vw, 3.7rem)`, weight `800`, line-height `1.15`, letter-spacing `-0.03em`, colour `#011B32`.
   - `h2`: `clamp(1.65rem, 3.5vw, 2.5rem)`, weight `800`, line-height `1.15`, letter-spacing `-0.025em`, colour `#011B32`.
   - `h3`: `1.15rem`, weight `700`, letter-spacing `-0.01em`.
-  - `.eyebrow`: `0.88rem`, weight `700`, colour `#00796B` (light) or `#01E4CD` (dark).
+  - `.eyebrow`: `0.88rem`, weight `700`, colour `#0068A8` (light) or `#66D1FF` (dark).
 - **Body (`--font-body`):** `'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif` at `17px / 1.65`.
 - **Monospace (`--font-mono`):** `ui-monospace, SFMono-Regular, Menlo, Consolas, monospace` (or `IBM Plex Mono` in film HUDs) for prompts, clinical safety codes (`DCB0129`, `DCB0160`), and metadata.
 - **Line Length:** Cap prose paragraphs at `max-width: 65ch` (`62ch` for lead intros) for dyslexic and neurodivergent readability.
@@ -86,11 +84,11 @@ Every interactive element must preserve a high-visibility yellow-and-navy focus 
 
 - **Container width:** `--wrap: 1140px`, horizontal padding `20px`, centered.
 - **Section rhythm:** `padding: 84px 0` on desktop, alternating `#F7FAFC` (`body`), `#EEF4F8` (`section.alt`), and `#011B32` (`section.dark`).
-- **Border radius:** `16px` on marketing/editorial cards (`site.css`), `8px` on documentation UI elements (`practicedev.cloud`).
-- **Tactile Card Elevation:**
+- **Border radius:** `22px` on Liquid Glass cards (`site.css`), `999px` on pill buttons and tags.
+- **Liquid Glass Card Elevation:**
   ```css
-  --shadow-card: inset 0 1px 0 0 rgba(255, 255, 255, 0.95), 0 4px 0 0 #011B32, 3px 4px 0 0 #011B32, 0 10px 22px -4px rgba(1, 27, 50, 0.16);
-  --shadow-card-hover: inset 0 1px 0 0 #FFFFFF, 0 5px 0 0 #00796B, 5px 6px 0 0 #011B32, 0 18px 32px -4px rgba(1, 27, 50, 0.22);
+  --shadow-card: inset 0 1px 0 0 rgba(255, 255, 255, 0.96), 0 8px 28px -6px rgba(1, 27, 50, 0.12), 0 2px 6px rgba(1, 27, 50, 0.05);
+  --shadow-card-hover: inset 0 1px 0 0 #FFFFFF, 0 16px 38px -6px rgba(0, 104, 168, 0.22), 0 4px 12px -2px rgba(1, 27, 50, 0.08);
   ```
 - **Sticky Navigation:** `#011B32` header, transitioning smoothly on scroll to `rgba(1, 27, 50, 0.96)` with subtle `1px solid #123E66` bottom border. Always include a visible-on-focus `<a class="skip" href="#main">Skip to content</a>` link.
 
@@ -119,8 +117,8 @@ Every interactive element must preserve a high-visibility yellow-and-navy focus 
 
 ## 7. Strict Anti-Patterns (What AI Agents Must Never Generate)
 
-1. **No generic AI purple/pink gradients** (`#6366f1`, `#a855f7`, neon rainbow SaaS hero blobs). Stick strictly to NCD Navy, Stethoscope Blue, and Teal.
-2. **No bright `#01E4CD` text on white/light backgrounds** — fails WCAG AA contrast. Use `#00796B` for teal text on light surfaces.
+1. **No generic AI purple/pink gradients or teal primary buttons/headings** (`#6366f1`, `#a855f7`, `#01E4CD` as primary UI accent). Stick strictly to NCD Navy (`#011B32`), NCD Blue (`#0068A8`), and Stethoscope Blue (`#01ACFD` / `#66D1FF`).
+2. **No low-contrast light blue text on white/light backgrounds** — fails WCAG AA contrast. Use `#0068A8` (`--text-blue`) for blue text on light surfaces and `#66D1FF` (`--blue-soft`) on dark `#011B32` surfaces.
 3. **No leading emojis inside formal documentation headings or sidebar labels** (enforced by automated toolkit checks).
 4. **No external font trackers or unnecessary cookies** — prefer self-hosted `Montserrat` WOFF2 files and zero-cookie pages.
 5. **No decorative motion that ignores `prefers-reduced-motion: reduce`** — disable animations and smooth scrolling when reduced motion is requested.

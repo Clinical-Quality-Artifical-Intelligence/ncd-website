@@ -68,46 +68,6 @@
     });
   });
 
-  // Interactive 3D perspective tilt on cards (desktop pointers only; respects reduced motion)
-  var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (!reducedMotion) {
-    var TILT_SELECTOR = '.card, .person, .road li, .feature, .steps button';
-    var activeCard = null;
-
-    function resetCard(el) {
-      if (!el) return;
-      el.style.removeProperty('--rx');
-      el.style.removeProperty('--ry');
-    }
-
-    document.addEventListener('pointermove', function (e) {
-      if (e.pointerType === 'touch') return;
-      var target = e.target && e.target.closest ? e.target.closest(TILT_SELECTOR) : null;
-      if (activeCard && activeCard !== target) {
-        resetCard(activeCard);
-        activeCard = null;
-      }
-      if (!target) return;
-      activeCard = target;
-      var rect = target.getBoundingClientRect();
-      if (!rect.width || !rect.height) return;
-      var px = (e.clientX - rect.left) / rect.width;
-      var py = (e.clientY - rect.top) / rect.height;
-      var maxTilt = target.classList.contains('feature') ? 3.5 : 8;
-      var rx = ((0.5 - py) * maxTilt).toFixed(2);
-      var ry = ((px - 0.5) * maxTilt).toFixed(2);
-      target.style.setProperty('--rx', rx + 'deg');
-      target.style.setProperty('--ry', ry + 'deg');
-    }, { passive: true });
-
-    document.addEventListener('pointerout', function (e) {
-      if (activeCard && (!e.relatedTarget || !activeCard.contains(e.relatedTarget))) {
-        resetCard(activeCard);
-        activeCard = null;
-      }
-    });
-  }
-
   // Fullscreen autoplay launcher for "The Arrival" (delegates click gesture via allow="autoplay; fullscreen")
   var filmTriggers = document.querySelectorAll('[data-open-film]');
   var activeModal = null, lastTrigger = null;
