@@ -6,7 +6,7 @@
 
 Canonical URL: `https://nursingcitizendevelopment.com/design.md`
 Machine-readable content guide: `https://nursingcitizendevelopment.com/llms.txt`
-Last verified: `2026-12-12`
+Last verified: `2026-12-23`
 
 ---
 
@@ -14,9 +14,9 @@ Last verified: `2026-12-12`
 
 Nursing Citizen Development's aesthetic is **calm, trustworthy, nurse-led editorial** — never generic SaaS hype and never sterile clinical grey.
 
-- **Light-first NCD Blue Liquid Glass for reading and learning** (`nursingcitizendevelopment.com`, `handbook.nursingcitizendevelopment.com`, `practicedev.cloud`): calm blue-tinted paper surfaces (`#F2F7FC` / `#E8F1FA`), translucent white glass cards (`rgba(255, 255, 255, 0.88)`), deep NCD Navy (`#011B32`) headings and structure, NCD Blue (`#0068A8`) links, eyebrows, tags, and buttons, and Stethoscope Blue (`#01ACFD` / `#66D1FF`) accents on dark Navy sections.
+- **Light-first and flat for reading and learning** (`nursingcitizendevelopment.com`, `practicedev.cloud`): solid pale paper (`#F7FAFC` / `#EAF1F6`), white cards with a `1px` hairline rule, deep NCD Navy (`#011B32`) headings and structure, NCD Blue (`#0068A8`) links and buttons, and sky blue (`#3DBEFD` / `#66D1FF`) accents on Navy sections.
 - **Dark-first for projected cinema and broadcast** (`avt.nursingcitizendevelopment.com`, `ethics.nursingcitizendevelopment.com`, Microsoft Teams backgrounds, Tali animated films): deep NCD Navy (`#011B32` / `#010B16`) canvas with glowing Stethoscope Blue (`#01ACFD`) and Sky Blue (`#66D1FF`) accents.
-- **Liquid Glass depth:** Interactive cards use translucent surfaces, crisp `1px` specular white rims, rounded `22px` corners, pill buttons (`999px`), and soft blue-tinted elevation rather than heavy dark-ink hard borders or teal primary UI tokens.
+- **Flat surfaces:** Solid colour, hairline rules and one `10px` corner radius. No gradients, glows, blur, card shadows or lift on hover.
 
 ---
 
@@ -27,14 +27,14 @@ Nursing Citizen Development's aesthetic is **calm, trustworthy, nurse-led editor
 | Token | Hex | Role | Usage Rule |
 |---|---|---|---|
 | `--navy` / `--ink` | `#011B32` | Primary dark ink, header, footer, display headings | Primary structural anchor on light and dark modes |
-| `--navy-2` | `#072A4A` | Secondary dark surface | Dark-section cards and subtle gradients |
+| `--navy-2` | `#072A4A` | Secondary dark surface | Secondary dark surfaces |
 | `--navy-tint` | `#123E66` | Dark border / subtle hover | Hairline dividers on dark backgrounds |
 | `--text-blue` / `--link` | `#0068A8` | Primary interactive blue, links, eyebrows, tags, and light-mode buttons | High-contrast accessible NCD Blue on light surfaces |
 | `--blue` | `#01ACFD` | Stethoscope Blue highlight | Primary bright accent on dark `#011B32` surfaces, hero CTAs, and active indicators |
-| `--blue-soft` | `#66D1FF` | Soft sky-blue highlight | Dark-surface links, eyebrows, and subtle radial highlights |
-| `--paper` | `#F2F7FC` | Primary page background | Calm blue-tinted off-white canvas |
-| `--white` / `--surface` | `#FFFFFF` | Card surface | Translucent glass cards (`rgba(255, 255, 255, 0.88)`) |
-| `--mist` | `#E8F1FA` | Alternating section surface | Soft section rhythm (`section.alt`) |
+| `--blue-soft` | `#66D1FF` | Soft sky-blue highlight | Dark-surface links, eyebrows and wheel outlines |
+| `--paper` | `#F7FAFC` | Primary page background | Calm blue-tinted off-white canvas |
+| `--white` / `--surface` | `#FFFFFF` | Card surface | Solid white cards with a hairline rule |
+| `--mist` | `#EAF1F6` | Alternating section surface | Soft section rhythm (`section.alt`) |
 | `--surface-sunk` | `#EAF1F6` | Inset panels / tables | Subtle recessed containers |
 | `--ink` / `--text` | `#1F3447` | Primary body copy | High-readability dark slate on `#F7FAFC` / `#FFFFFF` |
 | `--slate` / `--text-muted` | `#3E5568` | Secondary captions, intros | Accessible muted copy |
@@ -69,12 +69,10 @@ Every interactive element must preserve a high-visibility yellow-and-navy focus 
 
 ## 3. Typography & Editorial Measure
 
-- **Display & Headings (`--font-display`):** Self-hosted `Montserrat` (`600`, `700`, `800`, SIL Open Font Licence), fallback `system-ui, -apple-system, Arial, sans-serif`.
-  - `h1`: `clamp(2.2rem, 5.4vw, 3.7rem)`, weight `800`, line-height `1.15`, letter-spacing `-0.03em`, colour `#011B32`.
-  - `h2`: `clamp(1.65rem, 3.5vw, 2.5rem)`, weight `800`, line-height `1.15`, letter-spacing `-0.025em`, colour `#011B32`.
-  - `h3`: `1.15rem`, weight `700`, letter-spacing `-0.01em`.
-  - `.eyebrow`: `0.88rem`, weight `700`, colour `#0068A8` (light) or `#66D1FF` (dark).
-- **Body (`--font-body`):** `'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif` at `17px / 1.65`.
+- **One family for everything:** Self-hosted `Schibsted Grotesk` (variable `400`–`900`, SIL Open Font Licence), fallback `system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif`. Body is `17px / 1.6`.
+  - `h1`: `clamp(2.15rem, 5vw, 3.25rem)`, weight `500`, letter-spacing `-0.02em`, colour `#011B32`.
+  - `h2`: `clamp(1.6rem, 3vw, 2.1rem)`, weight `500`, letter-spacing `-0.01em`, colour `#011B32`.
+  - `h3`: `1.2rem`, weight `600`. No weight above `600`, no uppercase labels.
 - **Monospace (`--font-mono`):** `ui-monospace, SFMono-Regular, Menlo, Consolas, monospace` (or `IBM Plex Mono` in film HUDs) for prompts, clinical safety codes (`DCB0129`, `DCB0160`), and metadata.
 - **Line Length:** Cap prose paragraphs at `max-width: 65ch` (`62ch` for lead intros) for dyslexic and neurodivergent readability.
 
@@ -83,14 +81,9 @@ Every interactive element must preserve a high-visibility yellow-and-navy focus 
 ## 4. Layout, Spacing & Components
 
 - **Container width:** `--wrap: 1140px`, horizontal padding `20px`, centered.
-- **Section rhythm:** `padding: 84px 0` on desktop, alternating `#F7FAFC` (`body`), `#EEF4F8` (`section.alt`), and `#011B32` (`section.dark`).
-- **Border radius:** `22px` on Liquid Glass cards (`site.css`), `999px` on pill buttons and tags.
-- **Liquid Glass Card Elevation:**
-  ```css
-  --shadow-card: inset 0 1px 0 0 rgba(255, 255, 255, 0.96), 0 8px 28px -6px rgba(1, 27, 50, 0.12), 0 2px 6px rgba(1, 27, 50, 0.05);
-  --shadow-card-hover: inset 0 1px 0 0 #FFFFFF, 0 16px 38px -6px rgba(0, 104, 168, 0.22), 0 4px 12px -2px rgba(1, 27, 50, 0.08);
-  ```
-- **Sticky Navigation:** `#011B32` header, transitioning smoothly on scroll to `rgba(1, 27, 50, 0.96)` with subtle `1px solid #123E66` bottom border. Always include a visible-on-focus `<a class="skip" href="#main">Skip to content</a>` link.
+- **Section rhythm:** `padding: 72px 0` on desktop, alternating `#F7FAFC` (`body`), `#EAF1F6` (`section.alt`), and `#011B32` (`section.dark`).
+- **Border radius:** `10px` on cards, buttons, tags and panels.
+- **Sticky Navigation:** `#011B32` header with a `1px` bottom rule. Always include a visible-on-focus `<a class="skip" href="#main">Skip to content</a>` link.
 
 ---
 
@@ -120,6 +113,6 @@ Every interactive element must preserve a high-visibility yellow-and-navy focus 
 1. **No generic AI purple/pink gradients or teal primary buttons/headings** (`#6366f1`, `#a855f7`, `#01E4CD` as primary UI accent). Stick strictly to NCD Navy (`#011B32`), NCD Blue (`#0068A8`), and Stethoscope Blue (`#01ACFD` / `#66D1FF`).
 2. **No low-contrast light blue text on white/light backgrounds** — fails WCAG AA contrast. Use `#0068A8` (`--text-blue`) for blue text on light surfaces and `#66D1FF` (`--blue-soft`) on dark `#011B32` surfaces.
 3. **No leading emojis inside formal documentation headings or sidebar labels** (enforced by automated toolkit checks).
-4. **No external font trackers or unnecessary cookies** — prefer self-hosted `Montserrat` WOFF2 files and zero-cookie pages.
+4. **No external font trackers or unnecessary cookies** — prefer self-hosted `Schibsted Grotesk` WOFF2 files and zero-cookie pages.
 5. **No decorative motion that ignores `prefers-reduced-motion: reduce`** — disable animations and smooth scrolling when reduced motion is requested.
 6. **No clinical decision-making claims or fake patient data** — every example must be clearly labelled fictional and educational.

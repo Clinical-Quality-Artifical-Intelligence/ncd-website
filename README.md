@@ -27,7 +27,7 @@ Plain HTML, CSS and a little JavaScript. No build step and no frameworks. Hosted
 | `privacy.html`, `terms.html`, `accessibility.html` | Privacy and cookies, terms of use, accessibility statement |
 | `assets/site.css`, `assets/site.js` | Styles and the menu and Prompt Cycle tabs |
 | `assets/consent.js` | Cookie consent; Google Analytics loads only after a visitor accepts |
-| `assets/fonts/` | Self-hosted Montserrat (SIL Open Font Licence) |
+| `assets/fonts/` | Self-hosted Schibsted Grotesk (SIL Open Font Licence) |
 | `about.html`, `partner.html` and similar | Redirects from the old site's addresses |
 
 Built to WCAG 2.2 AA: keyboard accessible, screen reader friendly, and respects "reduce motion".
