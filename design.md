@@ -16,7 +16,7 @@ Nursing Citizen Development's aesthetic is **calm, trustworthy, nurse-led editor
 
 - **Light-first and flat for reading and learning** (`nursingcitizendevelopment.com`, `practicedev.cloud`): solid pale paper (`#F7FAFC` / `#EAF1F6`), white cards with a `1px` hairline rule, deep NCD Navy (`#011B32`) headings and structure, NCD Blue (`#0068A8`) links and buttons, and sky blue (`#3DBEFD` / `#66D1FF`) accents on Navy sections.
 - **Dark-first for projected cinema and broadcast** (`avt.nursingcitizendevelopment.com`, `ethics.nursingcitizendevelopment.com`, Microsoft Teams backgrounds, Tali animated films): deep NCD Navy (`#011B32` / `#010B16`) canvas with glowing Stethoscope Blue (`#01ACFD`) and Sky Blue (`#66D1FF`) accents.
-- **Flat surfaces:** Solid colour, hairline rules and one `10px` corner radius. No gradients, glows, blur, card shadows or lift on hover.
+- **Flat surfaces:** Solid colour, hairline rules, `12px` card corners and `8px` button corners. No gradients, glows, blur, card shadows or lift on hover.
 
 ---
 
@@ -69,20 +69,25 @@ Every interactive element must preserve a high-visibility yellow-and-navy focus 
 
 ## 3. Typography & Editorial Measure
 
-- **One family for everything:** Self-hosted `Schibsted Grotesk` (variable `400`–`900`, SIL Open Font Licence), fallback `system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif`. Body is `17px / 1.6`.
-  - `h1`: `clamp(2.15rem, 5vw, 3.25rem)`, weight `500`, letter-spacing `-0.02em`, colour `#011B32`.
-  - `h2`: `clamp(1.6rem, 3vw, 2.1rem)`, weight `500`, letter-spacing `-0.01em`, colour `#011B32`.
-  - `h3`: `1.2rem`, weight `600`. No weight above `600`, no uppercase labels.
+- **One family for everything:** Self-hosted `Schibsted Grotesk` (variable `400`–`900`, SIL Open Font Licence), fallback `system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif`. Sizes follow the Material Design 3 type scale in `assets/tokens.css`. Body is `16px / 24px`.
+  - Home headline: `45px / 52px`, dropping to `36px / 44px` below `1200px` and `32px / 40px` below `600px`.
+  - `h1`: `36px / 44px` (`32px / 40px` below `600px`), weight `400`, colour `#011B32`.
+  - `h2`: `28px / 36px`, weight `400`, colour `#011B32`.
+  - `h3` and card titles: `22px / 28px`, weight `400`.
+  - Buttons, tags and labels: `14px / 20px`, weight `500`. No uppercase labels.
 - **Monospace (`--font-mono`):** `ui-monospace, SFMono-Regular, Menlo, Consolas, monospace` (or `IBM Plex Mono` in film HUDs) for prompts, clinical safety codes (`DCB0129`, `DCB0160`), and metadata.
-- **Line Length:** Cap prose paragraphs at `max-width: 65ch` (`62ch` for lead intros) for dyslexic and neurodivergent readability.
+- **Line Length:** Cap prose paragraphs at `max-width: 60ch` for dyslexic and neurodivergent readability.
 
 ---
 
 ## 4. Layout, Spacing & Components
 
-- **Container width:** `--wrap: 1140px`, horizontal padding `20px`, centered.
-- **Section rhythm:** `padding: 72px 0` on desktop, alternating `#F7FAFC` (`body`), `#EAF1F6` (`section.alt`), and `#011B32` (`section.dark`).
-- **Border radius:** `10px` on cards, buttons, tags and panels.
+- **Tokens:** Take every spacing, size, corner and breakpoint value from `assets/tokens.css`. It is generated, so never edit it or type a value by hand.
+- **Container width:** `1200px`, centred, with `16px` side margins (`24px` from `600px`).
+- **Breakpoints:** `600px`, `840px` and `1200px`. The menu button shows below `840px`.
+- **Section rhythm:** `padding: 72px 0` (`48px 0` below `600px`), alternating `#F7FAFC` (`body`), `#EAF1F6` (`section.alt`), and `#011B32` (`section.dark`).
+- **Border radius:** `12px` on cards and panels, `8px` on buttons, tags and small tiles.
+- **Tap targets:** at least `48px` by `48px` for every button and menu link.
 - **Sticky Navigation:** `#011B32` header with a `1px` bottom rule. Always include a visible-on-focus `<a class="skip" href="#main">Skip to content</a>` link.
 
 ---
