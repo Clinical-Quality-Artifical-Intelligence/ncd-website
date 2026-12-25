@@ -12,6 +12,7 @@
 <meta property="og:url" content="https://nursingcitizendevelopment.com/">
 <meta property="og:image" content="https://nursingcitizendevelopment.com/assets/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/tokens.css">
 <link rel="stylesheet" href="assets/site.css">
 <script src="assets/site.js" defer></script>
 <script src="assets/consent.js" defer></script>
@@ -54,9 +55,9 @@
 <table class="cookies">
 <thead><tr><th scope="col">Name</th><th scope="col">Type</th><th scope="col">What it does</th><th scope="col">How long</th></tr></thead>
 <tbody>
-<tr><td>ncd-site-consent (browser local storage, not a cookie)</td><td>Strictly necessary</td><td>Remembers whether you accepted or rejected analytics, so we don't ask on every page. Not shared with anyone.</td><td>Until you clear your browser data</td></tr>
-<tr><td>_ga, _ga_NNVRRR8ZN8</td><td>Analytics (optional)</td><td>Google Analytics: counts visits and shows which pages are read, roughly where visitors are (country or city, not your exact location), what device they use, which website sent them, and which of our free resources they open.</td><td>Up to 2 years</td></tr>
-<tr><td>PostHog EU (in-memory only, no cookies set)</td><td>Analytics (optional)</td><td>PostHog EU Cloud (Frankfurt): cookieless product analytics and optional in-page impact surveys to understand which nursing AI resources help visitors most. Runs in memory-only mode with all text inputs masked and only loads after you accept analytics.</td><td>Cleared when you close the tab</td></tr>
+<tr><td data-label="Name">ncd-site-consent (browser local storage, not a cookie)</td><td data-label="Type">Strictly necessary</td><td data-label="What it does">Remembers whether you accepted or rejected analytics, so we don't ask on every page. Not shared with anyone.</td><td data-label="How long">Until you clear your browser data</td></tr>
+<tr><td data-label="Name">_ga, _ga_NNVRRR8ZN8</td><td data-label="Type">Analytics (optional)</td><td data-label="What it does">Google Analytics: counts visits and shows which pages are read, roughly where visitors are (country or city, not your exact location), what device they use, which website sent them, and which of our free resources they open.</td><td data-label="How long">Up to 2 years</td></tr>
+<tr><td data-label="Name">PostHog EU (in-memory only, no cookies set)</td><td data-label="Type">Analytics (optional)</td><td data-label="What it does">PostHog EU Cloud (Frankfurt): cookieless product analytics and optional in-page impact surveys to understand which nursing AI resources help visitors most. Runs in memory-only mode with all text inputs masked and only loads after you accept analytics.</td><td data-label="How long">Cleared when you close the tab</td></tr>
 </tbody>
 </table>
 <p><strong>We only set analytics cookies if you click "Accept analytics cookies".</strong> If you reject them, or make no choice, Google Analytics does not load at all. Google Signals and advertising features are switched off, and IP addresses are anonymised. Analytics data is kept for 14 months.</p>
